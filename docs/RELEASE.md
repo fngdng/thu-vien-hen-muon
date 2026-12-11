@@ -1,13 +1,13 @@
-# Phiên bản bàn giao kỹ thuật
+# Gói chuẩn bị nộp cuối kỳ
 
 | Hạng mục | Hiện vật |
 | --- | --- |
-| Kho và mốc B9 | [Repo GitHub](https://github.com/fngdng/thu-vien-hen-muon), tag `buoi-9`, commit `5535e39` |
-| Phiên bản diễn tập | Tag `v0.1.0-demo` và README tại cùng mốc |
-| Chạy lại | [README](../README.md), migration chuẩn, `seed_demo` và `serve_demo` |
-| Kiểm chứng | 14 test tự động, ca trình duyệt Edge và [ảnh bằng chứng](TEST-REPORT.md) |
-| Báo cáo và slide | [PDF](../submission/bao-cao-cse3045.pdf), [Word](../submission/bao-cao-cse3045.docx), [PowerPoint](../submission/thuyet-trinh-cse3045.pptx) |
-| Trình diễn | [Kịch bản demo](DEMO.md) |
+| Báo cáo cá nhân | [PDF 22 trang](../submission/bao-cao-cse3045.pdf) và [bản Word](../submission/bao-cao-cse3045.docx) |
+| Link Git/tag | [v0.1.1-demo](https://github.com/fngdng/thu-vien-hen-muon/tree/v0.1.1-demo) chứa mã nguồn, hồ sơ trong `docs/`, nhật ký trong `docs/PLAN.md`, và [bằng chứng kiểm thử](TEST-REPORT.md) |
+| Slide và tài liệu trình bày | [PowerPoint](../submission/thuyet-trinh-cse3045.pptx) và [kịch bản demo, câu hỏi bảo vệ](DEMO.md) |
+| Hướng dẫn chạy | [README tại tag v0.1.1-demo](https://github.com/fngdng/thu-vien-hen-muon/blob/v0.1.1-demo/README.md). Trên Windows, mở thư mục repo và chạy `.\run-demo.cmd` |
+
+Mốc Buổi 9 được lưu ở [tag buoi-9](https://github.com/fngdng/thu-vien-hen-muon/tree/buoi-9), commit `5535e39`. Tag bàn giao ở bảng trên dùng để đối chiếu đúng phiên bản tài liệu và bản chạy cho cuối kỳ.
 
 ## Nghiệm thu kỹ thuật
 
@@ -15,7 +15,6 @@
 
 ## Việc cần xác nhận để nộp
 
-- Điền thông tin sinh viên/MSSV. Xác nhận phần tự thực hiện và mức hỗ trợ trong báo cáo, slide và `CONTRIBUTIONS.md`.
-- Ghi kết quả dùng thử và diễn tập thực tế theo lịch học. Giữ các mốc lịch sử Git ở ngày thực hiện.
-- Cấp quyền đọc repo riêng tư cho người chấm, đối chiếu link/commit trên phiếu B9 và kiểm tra kênh nộp theo LMS.
-- Chọn tag chính thức sau khi xác nhận báo cáo, slide, demo và kết quả cuối cùng cùng phiên bản. Nộp và trình bày theo ngày thi của học phần.
+- Ghi kết quả dùng thử, diễn tập và phần trực tiếp thực hiện trên repo học phần khi có bằng chứng. Phần đã xác nhận về kho năm 2024 và mức hỗ trợ hiện tại đã ghi ở [CONTRIBUTIONS.md](CONTRIBUTIONS.md).
+- Cấp quyền đọc repo riêng tư cho người chấm. Vào ngày thi, gửi báo cáo, slide, link tag và hướng dẫn chạy theo kênh được thông báo.
+- Trình bày và trả lời về dự án trong buổi thi. Nếu tài liệu hoặc mã nguồn được cập nhật thêm, đối chiếu tag mới với bản dùng để trình bày trước khi nộp lại.

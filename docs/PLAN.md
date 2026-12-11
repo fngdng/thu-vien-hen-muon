@@ -51,6 +51,8 @@ Nếu thiếu thời gian, ưu tiên W01–W06 và bằng chứng kiểm thử. 
 | 11/12/2026 | Cài stack, sinh migration, thực hiện US01–US06, giao diện và dữ liệu mẫu | Commit `ac1e956`, 14 ca Django, phiên Edge và ảnh tại `docs/evidence/` | Dùng thử với người thật và ghi nhận phản hồi |
 | 11/12/2026 | Soạn báo cáo, slide và kịch bản. Đóng tag diễn tập | Tag `v0.1.0-demo`, thư mục `submission/` và kịch bản demo | Xác nhận phần sinh viên tự làm, cập nhật hồ sơ và ngày thi |
 | 11/12/2026 | Cấu hình khởi động VS Code và thêm lệnh chạy Windows | Commit `b16fd29`. Task chuẩn bị chạy được trên DB trống, danh mục và màn đăng nhập trả HTTP 200 | Đưa lệnh chạy vào buổi dùng thử |
+| 11/12/2026 | Bổ sung bài ước lượng và lịch dùng thử | Commit `ae48ce6`. Lịch có hai vai dùng thử. Kế hoạch và WBS cùng tổng 40 giờ | Ghi kết quả thực tế sau khi dùng thử |
+| 12/12/2026 | Cập nhật bìa, ghi nhận nguồn đề tài và chuẩn bị gói nộp cùng phiên bản | Tag `v0.1.1-demo` và `docs/RELEASE.md` | Kiểm tra quyền người chấm và diễn tập theo lịch thi |
 
 Kết quả theo đường cơ sở: bản kỹ thuật được làm sớm trong tuần khởi tạo với hỗ trợ của Codex. Thời lượng 40 giờ là ngân sách dự kiến. Tuần 2–4 tiếp tục theo dõi việc sinh viên tự chạy, giải thích và sửa theo phản hồi thực tế. Khi có thay đổi, bổ sung một dòng nhật ký có commit, kết quả và quyết định.
 
