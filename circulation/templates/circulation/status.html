@@ -1,0 +1,2 @@
+<span class="badge badge-{{ loan.status }}">{{ loan.get_status_display }}</span>
+{% if loan.overdue %}<span class="badge badge-overdue">Quá hạn</span>{% endif %}

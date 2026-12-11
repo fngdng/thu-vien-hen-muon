@@ -1,0 +1,5 @@
+{% extends "circulation/base.html" %}
+{% block title %}Không có quyền truy cập{% endblock %}
+{% block content %}
+<section class="empty"><h1>Không có quyền truy cập</h1><a class="button" href="{% url 'catalog' %}">Về danh mục</a></section>
+{% endblock %}

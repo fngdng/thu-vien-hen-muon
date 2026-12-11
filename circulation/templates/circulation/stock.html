@@ -1,0 +1,5 @@
+{% if book.available %}
+  <span class="badge badge-available">Còn {{ book.available }}/{{ book.stock }} bản</span>
+{% else %}
+  <span class="badge badge-closed">Hết bản khả dụng</span>
+{% endif %}

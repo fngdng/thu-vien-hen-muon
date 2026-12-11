@@ -1,0 +1,23 @@
+{% extends "circulation/base.html" %}
+{% block title %}Mã {{ loan.code }}{% endblock %}
+{% block content %}
+<a class="back-link" href="{% url 'reader_loans' %}">← Lượt của tôi</a>
+<article class="panel receipt">
+  <p class="book-topic">Mã xác nhận</p><h1 class="code">{{ loan.code }}</h1>
+  {% include "circulation/status.html" with loan=loan only %}
+  <h2><a href="{% url 'book_detail' loan.copy.book.slug %}">{{ loan.copy.book.title }}</a></h2>
+  <dl class="facts">
+    <div><dt>Mã bản</dt><dd>{{ loan.copy.barcode }}</dd></div>
+    <div><dt>Ngày giữ</dt><dd>{{ loan.reserved_at|date:"d/m/Y H:i" }}</dd></div>
+    {% if loan.borrowed_at %}<div><dt>Ngày nhận</dt><dd>{{ loan.borrowed_at|date:"d/m/Y H:i" }}</dd></div>{% endif %}
+    {% if loan.due_date %}<div><dt>Hạn trả</dt><dd>{{ loan.due_date|date:"d/m/Y" }}</dd></div>{% endif %}
+    {% if loan.closed_at %}<div><dt>Ngày đóng</dt><dd>{{ loan.closed_at|date:"d/m/Y H:i" }}</dd></div>{% endif %}
+  </dl>
+  {% if loan.status == "reserved" %}
+    <p>Đưa mã xác nhận cho thủ thư khi đến nhận sách tại quầy.</p>
+    <form action="{% url 'cancel_reservation' loan.public_id %}" method="post">
+      {% csrf_token %}<button class="button button-outline" type="submit">Hủy giữ sách</button>
+    </form>
+  {% endif %}
+</article>
+{% endblock %}

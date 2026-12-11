@@ -1,0 +1,18 @@
+{% extends "circulation/base.html" %}
+{% block title %}Lượt của tôi{% endblock %}
+{% block content %}
+<h1 class="page-title">Lượt của tôi</h1>
+{% for loan in page %}
+  <article class="panel transaction">
+    <div>
+      <p class="book-topic">{{ loan.copy.book.topic.name }}</p>
+      <h2><a href="{% url 'loan_detail' loan.public_id %}">{{ loan.copy.book.title }}</a></h2>
+      <p class="muted">{{ loan.reserved_at|date:"d/m/Y H:i" }} · <span class="code">{{ loan.code }}</span></p>
+    </div>
+    <div>{% include "circulation/status.html" with loan=loan only %}</div>
+  </article>
+{% empty %}
+  <div class="empty"><h2>Bạn chưa có lượt giữ hoặc mượn</h2><a class="button" href="{% url 'catalog' %}">Xem danh mục</a></div>
+{% endfor %}
+{% include "circulation/pagination.html" %}
+{% endblock %}

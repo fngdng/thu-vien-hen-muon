@@ -1,0 +1,28 @@
+{% extends "circulation/base.html" %}
+{% block title %}{{ book.title }}{% endblock %}
+{% block content %}
+<a class="back-link" href="{% url 'catalog' %}">← Danh mục sách</a>
+<article class="detail panel">
+  {% include "circulation/cover.html" with book=book only %}
+  <div>
+    <p class="book-topic">{{ book.topic.name }}</p>
+    <h1>{{ book.title }}</h1>
+    <p class="lead muted">{{ book.author }}</p>
+    {% include "circulation/stock.html" with book=book only %}
+    <p class="summary">{{ book.summary }}</p>
+    {% if current %}
+      <a class="button" href="{% url 'loan_detail' current.public_id %}">Xem lượt đang mở</a>
+    {% elif user.is_staff %}
+      <a class="button button-outline" href="{% url 'desk' %}">Đến bàn thủ thư</a>
+    {% elif book.available %}
+      {% if user.is_authenticated %}
+        <form method="post" action="{% url 'reserve' book.slug %}">
+          {% csrf_token %}<button class="button" type="submit">Giữ một bản</button>
+        </form>
+      {% else %}
+        <a class="button" href="{% url 'login' %}?next={{ request.path|urlencode }}">Đăng nhập để giữ sách</a>
+      {% endif %}
+    {% endif %}
+  </div>
+</article>
+{% endblock %}
