@@ -54,4 +54,4 @@ Xem [kết quả và cách chạy kiểm thử trình duyệt](docs/TEST-REPORT.
 - [Phiên bản bàn giao và những mục cần xác nhận](docs/RELEASE.md)
 - [Báo cáo PDF](submission/bao-cao-cse3045.pdf), [bản Word](submission/bao-cao-cse3045.docx) và [slide PowerPoint](submission/thuyet-trinh-cse3045.pptx)
 
-Hồ sơ Buổi 9 nằm tại [tag buoi-9](https://github.com/fngdng/thu-vien-hen-muon/tree/buoi-9), commit `5535e39`. Gói chuẩn bị nộp cuối kỳ nằm tại [tag v0.1.1-demo](https://github.com/fngdng/thu-vien-hen-muon/tree/v0.1.1-demo).
+Hồ sơ Buổi 9 nằm tại [tag buoi-9](https://github.com/fngdng/thu-vien-hen-muon/tree/buoi-9), commit `5535e39`. Gói chuẩn bị nộp cuối kỳ nằm tại [tag v0.1.2-demo](https://github.com/fngdng/thu-vien-hen-muon/tree/v0.1.2-demo).

@@ -53,6 +53,7 @@ Nếu thiếu thời gian, ưu tiên W01–W06 và bằng chứng kiểm thử. 
 | 11/12/2026 | Cấu hình khởi động VS Code và thêm lệnh chạy Windows | Commit `b16fd29`. Task chuẩn bị chạy được trên DB trống, danh mục và màn đăng nhập trả HTTP 200 | Đưa lệnh chạy vào buổi dùng thử |
 | 11/12/2026 | Bổ sung bài ước lượng và lịch dùng thử | Commit `ae48ce6`. Lịch có hai vai dùng thử. Kế hoạch và WBS cùng tổng 40 giờ | Ghi kết quả thực tế sau khi dùng thử |
 | 12/12/2026 | Cập nhật bìa, ghi nhận nguồn đề tài và chuẩn bị gói nộp cùng phiên bản | Tag `v0.1.1-demo` và `docs/RELEASE.md` | Kiểm tra quyền người chấm và diễn tập theo lịch thi |
+| 12/12/2026 | Biên tập lại báo cáo theo chương, bổ sung ví dụ và chuẩn hóa bố cục học phần | PDF và Word tại tag `v0.1.2-demo` | Dùng đúng phiên bản tài liệu khi diễn tập và nộp |
 
 Kết quả theo đường cơ sở: bản kỹ thuật được làm sớm trong tuần khởi tạo với hỗ trợ của Codex. Thời lượng 40 giờ là ngân sách dự kiến. Tuần 2–4 tiếp tục theo dõi việc sinh viên tự chạy, giải thích và sửa theo phản hồi thực tế. Khi có thay đổi, bổ sung một dòng nhật ký có commit, kết quả và quyết định.
 

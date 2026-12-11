@@ -3,9 +3,9 @@
 | Hạng mục | Hiện vật |
 | --- | --- |
 | Báo cáo cá nhân | [PDF 22 trang](../submission/bao-cao-cse3045.pdf) và [bản Word](../submission/bao-cao-cse3045.docx) |
-| Link Git/tag | [v0.1.1-demo](https://github.com/fngdng/thu-vien-hen-muon/tree/v0.1.1-demo) chứa mã nguồn, hồ sơ trong `docs/`, nhật ký trong `docs/PLAN.md`, và [bằng chứng kiểm thử](TEST-REPORT.md) |
+| Link Git/tag | [v0.1.2-demo](https://github.com/fngdng/thu-vien-hen-muon/tree/v0.1.2-demo) chứa mã nguồn, hồ sơ trong `docs/`, nhật ký trong `docs/PLAN.md`, và [bằng chứng kiểm thử](TEST-REPORT.md) |
 | Slide và tài liệu trình bày | [PowerPoint](../submission/thuyet-trinh-cse3045.pptx) và [kịch bản demo, câu hỏi bảo vệ](DEMO.md) |
-| Hướng dẫn chạy | [README tại tag v0.1.1-demo](https://github.com/fngdng/thu-vien-hen-muon/blob/v0.1.1-demo/README.md). Trên Windows, mở thư mục repo và chạy `.\run-demo.cmd` |
+| Hướng dẫn chạy | [README tại tag v0.1.2-demo](https://github.com/fngdng/thu-vien-hen-muon/blob/v0.1.2-demo/README.md). Trên Windows, mở thư mục repo và chạy `.\run-demo.cmd` |
 
 Mốc Buổi 9 được lưu ở [tag buoi-9](https://github.com/fngdng/thu-vien-hen-muon/tree/buoi-9), commit `5535e39`. Tag bàn giao ở bảng trên dùng để đối chiếu đúng phiên bản tài liệu và bản chạy cho cuối kỳ.
 
