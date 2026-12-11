@@ -6,7 +6,11 @@
 
 ## Chạy bản demo trên Windows
 
-Yêu cầu Python 3.12–3.14. Bản được kiểm tra với Python 3.14.5, Django 5.2.20, SQLite và Waitress 3.0.2. Sau khi tải hoặc clone repo, mở PowerShell ở thư mục có `manage.py`.
+Yêu cầu Python 3.12–3.14. Bản được kiểm tra với Python 3.14.5, Django 5.2.20, SQLite và Waitress 3.0.2.
+
+Trong VS Code, dùng **File → Open Folder** và chọn thư mục `thu-vien-hen-muon` có `manage.py` và `.vscode`. Khi đã có extension **Python Debugger**, nhấn **F5** để chạy cấu hình **Thư viện Hẹn Mượn (Windows)**. Task chuẩn bị sẽ cài phụ thuộc nếu cần, chạy migration và tạo dữ liệu mẫu.
+
+Bạn cũng có thể chạy `.\run-demo.cmd` trong terminal PowerShell ở cùng thư mục. Nếu cổng 8000 đang bận, dùng `.\run-demo.cmd --port 8010`. Khi cần chạy từng bước thủ công, dùng các lệnh sau.
 
 ```powershell
 python -m venv .venv

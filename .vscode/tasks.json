@@ -1,0 +1,15 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Chuẩn bị dữ liệu demo (Windows)",
+      "type": "process",
+      "command": "${env:ComSpec}",
+      "args": ["/d", "/c", ".\\run-demo.cmd", "--prepare"],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": []
+    }
+  ]
+}
