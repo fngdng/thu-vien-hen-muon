@@ -2,6 +2,19 @@
 
 Lập vào 11/12/2026 theo giờ Việt Nam. Kế hoạch dưới đây là đường cơ sở 40 giờ ước lượng, gồm kiểm thử, hồ sơ và diễn tập. Tuần 1 bắt đầu tại mốc khởi tạo. Lịch thi và mốc nộp thủ công theo LMS.
 
+## Bài tập ước lượng trong tài liệu học phần
+
+Ngân sách theo đề là 10 giờ/tuần × 4 tuần = 40 giờ. Dành 8 giờ cho sửa lỗi, viết báo cáo và diễn tập, còn 32 giờ phát triển.
+
+| Phương án | Giờ phát triển | So với ngân sách 32 giờ | Quyết định |
+| --- | ---: | --- | --- |
+| Luồng cốt lõi + UX | 22 + 4 = 26 | Còn 6 giờ | Chọn |
+| Luồng cốt lõi + AI | 22 + 12 = 34 | Vượt 2 giờ | Hoãn |
+
+Với Thư viện Hẹn Mượn, UX hỗ trợ trực tiếp việc tra cứu và đặt giữ trên điện thoại và bằng bàn phím. Kết quả có thể kiểm tra qua tác vụ tìm sách, giữ bản và đọc mã xác nhận ở chiều rộng 390 px. Giữ 6 giờ linh hoạt trong ngân sách phát triển để xử lý việc phát sinh và kiểm chứng luồng chính. Nếu xem xét AI sau này, thử một phương án nhỏ rồi ước lượng lại trước khi đưa vào kế hoạch.
+
+Các số 22, 12, 4 và 8 giờ ở phần này là dữ kiện của bài tập. Kế hoạch và WBS dưới đây là ước lượng theo từng việc cụ thể của dự án.
+
 ## Kế hoạch 4 tuần
 
 | Tuần | Công việc và mục tiêu | Đầu ra / tiêu chí kiểm tra | Giờ dự kiến | Phụ thuộc |
@@ -37,7 +50,15 @@ Nếu thiếu thời gian, ưu tiên W01–W06 và bằng chứng kiểm thử. 
 | 11/12/2026 | Chọn đề tài, lập hồ sơ ban đầu và khởi tạo Git trong thư mục mới | README và các tệp hồ sơ ở commit khởi tạo | Kiểm chứng stack và triển khai luồng tra cứu/giữ |
 | 11/12/2026 | Cài stack, sinh migration, thực hiện US01–US06, giao diện và dữ liệu mẫu | Commit `ac1e956`, 14 ca Django, phiên Edge và ảnh tại `docs/evidence/` | Dùng thử với người thật và ghi nhận phản hồi |
 | 11/12/2026 | Soạn báo cáo, slide và kịch bản. Đóng tag diễn tập | Tag `v0.1.0-demo`, thư mục `submission/` và kịch bản demo | Xác nhận phần sinh viên tự làm, cập nhật hồ sơ và ngày thi |
+| 11/12/2026 | Cấu hình khởi động VS Code và thêm lệnh chạy Windows | Commit `b16fd29`. Task chuẩn bị chạy được trên DB trống, danh mục và màn đăng nhập trả HTTP 200 | Đưa lệnh chạy vào buổi dùng thử |
 
 Kết quả theo đường cơ sở: bản kỹ thuật được làm sớm trong tuần khởi tạo với hỗ trợ của Codex. Thời lượng 40 giờ là ngân sách dự kiến. Tuần 2–4 tiếp tục theo dõi việc sinh viên tự chạy, giải thích và sửa theo phản hồi thực tế. Khi có thay đổi, bổ sung một dòng nhật ký có commit, kết quả và quyết định.
 
-Phản hồi người dùng dự kiến ở tuần 3: một người thử vai sinh viên và một người thử vai thủ thư. Ghi tên hoặc biệt danh với sự đồng ý, ngày thử, ca thử, vướng mắc và quyết định. Lịch thực hiện thực tế được ghi từ lúc hoạt động diễn ra.
+## Lịch dùng thử và ghi nhận phản hồi
+
+| Thời điểm dự kiến | Người tham gia dự kiến | Tác vụ | Điều cần quan sát |
+| --- | --- | --- | --- |
+| Tuần 3, trong W08 | Một người thử vai sinh viên | Trên điện thoại, tìm một đầu sách, giữ một bản và tải lại phiếu | Tìm được sách, nhận ra trạng thái và tra lại được mã |
+| Tuần 3, trong W08 | Một người thử vai thủ thư | Tìm theo mã, giao rồi nhận trả bản sách | Tìm đúng lượt, hiểu hạn trả và thấy tồn trở lại sau khi trả |
+
+Sau mỗi buổi, ghi ngày và giờ thực tế, tên hoặc biệt danh với sự đồng ý, ca thử, kết quả, phản hồi và quyết định xử lý. Dẫn commit hoặc bằng chứng nếu có thay đổi. Các buổi dùng thử với người thật đang chờ thực hiện. Các ca đã chạy trên trình duyệt nằm trong [báo cáo kiểm thử](TEST-REPORT.md). Rủi ro và phương án ứng phó nằm tại [RISKS.md](RISKS.md).
