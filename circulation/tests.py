@@ -168,7 +168,14 @@ class CirculationTests(TestCase):
             },
         )
         self.assertEqual(added.status_code, 302)
-        self.assertContains(self.client.get(reverse("catalog")), "Sách mới")
+        book = Book.objects.get(slug="sach-moi")
+        added_copy = self.client.post(
+            reverse("admin:circulation_copy_add"),
+            {"book": book.pk, "barcode": "NEW-01", "circulating": "on"},
+        )
+        self.assertEqual(added_copy.status_code, 302)
+        self.assertContains(self.client.get(reverse("catalog")), book.title)
+        self.assertContains(self.client.get(reverse("book_detail", args=[book.slug])), "Còn 1/1 bản")
 
     @override_settings(DEMO_MODE=True)
     def test_demo_seed_can_run_twice_without_duplicates(self):

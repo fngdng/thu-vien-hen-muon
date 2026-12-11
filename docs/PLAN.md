@@ -35,5 +35,9 @@ Nếu thiếu thời gian, ưu tiên W01–W06 và bằng chứng kiểm thử. 
 | Ngày (Việt Nam) | Thay đổi thực tế | Bằng chứng và kiểm chứng | Quyết định tiếp |
 | --- | --- | --- | --- |
 | 11/12/2026 | Chọn đề tài, lập hồ sơ ban đầu và khởi tạo Git trong thư mục mới | README và các tệp hồ sơ ở commit khởi tạo | Kiểm chứng stack và triển khai luồng tra cứu/giữ |
+| 11/12/2026 | Cài stack, sinh migration, thực hiện US01–US06, giao diện và dữ liệu mẫu | Commit `ac1e956`, 14 ca Django, phiên Edge và ảnh tại `docs/evidence/` | Dùng thử với người thật và ghi nhận phản hồi |
+| 11/12/2026 | Soạn báo cáo, slide và kịch bản. Đóng tag diễn tập | Tag `v0.1.0-demo`, thư mục `submission/` và kịch bản demo | Xác nhận phần sinh viên tự làm, cập nhật hồ sơ và ngày thi |
+
+Kết quả theo đường cơ sở: bản kỹ thuật được làm sớm trong tuần khởi tạo với hỗ trợ của Codex. Thời lượng 40 giờ là ngân sách dự kiến. Tuần 2–4 tiếp tục theo dõi việc sinh viên tự chạy, giải thích và sửa theo phản hồi thực tế. Khi có thay đổi, bổ sung một dòng nhật ký có commit, kết quả và quyết định.
 
 Phản hồi người dùng dự kiến ở tuần 3: một người thử vai sinh viên và một người thử vai thủ thư. Ghi tên hoặc biệt danh với sự đồng ý, ngày thử, ca thử, vướng mắc và quyết định. Lịch thực hiện thực tế được ghi từ lúc hoạt động diễn ra.
