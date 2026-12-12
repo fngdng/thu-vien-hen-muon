@@ -1,0 +1,26 @@
+@startuml
+skinparam componentStyle uml2
+actor "Sinh viên" as Student
+actor "Thủ thư" as Staff
+actor "Quản trị viên" as Admin
+component "Trình duyệt / HTML" as Browser
+package "Django" {
+ component "urls.py" as URL
+ component "views.py" as View
+ component "services.py" as Service
+ component "models.py / ORM" as ORM
+ component "Django Auth / Admin" as Auth
+}
+database "SQLite" as DB
+Student --> Browser
+Staff --> Browser
+Admin --> Browser
+Browser --> URL : HTTP
+URL --> View
+View --> Auth : kiểm tra quyền
+View --> Service : thay đổi lượt
+View --> ORM : tra cứu
+Service --> ORM : transaction.atomic
+Auth --> ORM
+ORM --> DB
+@enduml
