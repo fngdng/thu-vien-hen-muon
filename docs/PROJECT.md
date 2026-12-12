@@ -1,6 +1,6 @@
 # Khởi tạo dự án Thư viện Hẹn Mượn
 
-Ngày lập hồ sơ ban đầu 11/12/2026 (Asia/Ho_Chi_Minh).
+Ngày lập hồ sơ ban đầu 06/12/2026 (Asia/Ho_Chi_Minh).
 
 ## Bài toán và lựa chọn ý tưởng
 
