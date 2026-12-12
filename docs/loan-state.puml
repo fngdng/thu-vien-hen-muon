@@ -1,0 +1,12 @@
+@startuml
+state "Đang giữ" as Reserved
+state "Đang mượn" as Borrowed
+state "Đã trả" as Returned
+state "Đã hủy" as Cancelled
+[*] --> Reserved : reserve_book thành công
+Reserved --> Borrowed : handover / hạn trả +14 ngày
+Reserved --> Cancelled : cancel / closed_at
+Borrowed --> Returned : return / closed_at
+Returned --> [*]
+Cancelled --> [*]
+@enduml
