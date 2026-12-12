@@ -1,0 +1,27 @@
+@startuml
+actor "Sinh viên" as R
+participant "Django View" as V
+participant "Service" as S
+database "SQLite / ORM" as DB
+R -> V : POST /sach/{slug}/giu/
+V -> V : xác thực, kiểm tra quyền
+V -> S : reserve_book(reader, book)
+activate S
+S -> DB : kiểm tra lượt đang mở
+alt Đã có lượt
+ S --> V : LoanError
+ V --> R : redirect chi tiết + lỗi
+else Chưa có lượt
+ S -> DB : tìm Copy đang lưu hành, chưa có lượt mở
+ alt Hết bản
+  S --> V : LoanError
+  V --> R : redirect chi tiết + lỗi
+ else Còn bản
+  S -> DB : tạo Loan reserved
+  DB --> S : Loan
+  S --> V : Loan
+  V --> R : redirect phiếu UUID
+ end
+end
+deactivate S
+@enduml
