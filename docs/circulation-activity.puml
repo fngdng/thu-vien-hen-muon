@@ -1,0 +1,19 @@
+@startuml
+start
+:Đang giữ;
+if (Hủy lượt?) then (Có)
+ :Kiểm tra quyền và trạng thái;
+ :Cập nhật cancelled;
+else (Không)
+ :Thủ thư tìm mã;
+ :Kiểm tra quyền và trạng thái reserved;
+ :Giao sách, cập nhật borrowed;
+ :Ghi hạn trả 14 ngày;
+ :Thủ thư nhận trả;
+ :Kiểm tra trạng thái borrowed;
+ :Cập nhật returned;
+endif
+:Ghi closed_at;
+:Tính lại bản khả dụng khi truy vấn;
+stop
+@enduml
