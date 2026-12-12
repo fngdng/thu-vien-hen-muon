@@ -1,0 +1,30 @@
+@startuml
+actor "Thủ thư" as T
+participant "Django View" as V
+participant "Service" as S
+database "SQLite / ORM" as DB
+T -> V : GET /ban-thu-thu/?q=ma
+V -> DB : tìm lượt
+DB --> V : kết quả
+V --> T : danh sách lượt
+T -> V : POST handover
+V -> S : change_loan(id, handover)
+S -> DB : đọc trạng thái trong transaction
+alt reserved
+ S -> DB : borrowed, borrowed_at, due_date
+ S --> V : thành công
+else sai trạng thái
+ S --> V : LoanError
+end
+V --> T : redirect bàn thủ thư
+T -> V : POST return
+V -> S : change_loan(id, return)
+S -> DB : đọc trạng thái trong transaction
+alt borrowed
+ S -> DB : returned, closed_at
+ S --> V : thành công
+else sai trạng thái
+ S --> V : LoanError
+end
+V --> T : redirect bàn thủ thư
+@enduml
