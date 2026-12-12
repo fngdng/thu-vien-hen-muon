@@ -1,0 +1,25 @@
+@startuml
+start
+:Tra cứu danh mục;
+:Xem chi tiết sách;
+if (Đã đăng nhập?) then (Có)
+else (Không)
+ :Đăng nhập;
+endif
+:POST giữ sách;
+if (Tài khoản thủ thư?) then (Có)
+ :Từ chối 403;
+else (Không)
+ if (Có lượt đang mở?) then (Có)
+  :Thông báo đã có lượt;
+ else (Không)
+  if (Còn bản khả dụng?) then (Có)
+   :Tạo Loan reserved trong transaction;
+   :Hiển thị mã xác nhận;
+  else (Không)
+   :Thông báo hết bản;
+  endif
+ endif
+endif
+stop
+@enduml
