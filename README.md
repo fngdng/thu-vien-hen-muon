@@ -29,7 +29,7 @@ Tổng 40 giờ dự kiến. Không có số giờ thực tế theo ngày để 
 
 ## Mốc phát triển qua Git
 
-Các mã dưới đây được chép từ bảng lịch sử trong báo cáo dự án, chưa xác minh trực tiếp trên GitHub.
+Các mốc ban đầu được đối chiếu với lịch sử commit GitHub; xem [lịch sử đầy đủ](https://github.com/fngdng/thu-vien-hen-muon/commits/main/).
 
 | Ngày | Thay đổi | Commit/tag | Bằng chứng / bước tiếp |
 |---|---|---|---|
@@ -66,6 +66,43 @@ Mức độ đề xuất, không phải kết quả đo xác suất.
 | R04 | Demo không chạy | Thiếu phụ thuộc hoặc cổng bận | Cao | Tag, migration, seed, thử máy sạch |
 | R05 | UX khó dùng | Không tìm được mã trên điện thoại | Trung bình | Edge 390 px, dùng thử thật |
 | R06 | Thiếu bằng chứng tiến độ | Không có log giờ hoặc quyền repo | Cao | Git log, nhật ký, xác nhận quyền người chấm |
+
+## Cấu trúc thư mục
+
+```text
+thu-vien-hen-muon/
+├── circulation/
+│   ├── apps.py
+│   ├── models.py
+│   ├── services.py
+│   ├── views.py
+│   ├── urls.py
+│   └── tests.py
+├── henmuon/
+├── docs/
+│   ├── PLAN.md
+│   ├── architecture.puml
+│   ├── use-case.puml
+│   ├── loan-state.puml
+│   ├── reservation-sequence.puml
+│   └── circulation-sequence.puml
+├── manage.py
+├── requirements.txt
+├── run-demo.cmd
+└── README.md
+```
+
+Cây rút gọn các thành phần chính.
+
+## Thiết kế UML
+
+- [Component Diagram](docs/architecture.puml)
+- [Use Case Diagram](docs/use-case.puml)
+- [State Diagram](docs/loan-state.puml)
+- [Sequence Diagram: giữ sách](docs/reservation-sequence.puml)
+- [Sequence Diagram: giao và trả](docs/circulation-sequence.puml)
+
+Mở các tệp bằng PlantUML để xem sơ đồ.
 
 ## Workflow và sơ đồ
 
