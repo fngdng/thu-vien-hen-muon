@@ -1,0 +1,24 @@
+@startuml
+start
+:HTTP request;
+:urls.py định tuyến;
+:views.py kiểm tra method và quyền;
+if (Hợp lệ?) then (Có)
+ if (Tra cứu?) then (Có)
+  :ORM đọc SQLite;
+  :Render HTML;
+ else (Thay đổi lượt)
+  :services.py mở transaction;
+  :Kiểm tra điều kiện nghiệp vụ;
+  if (Hợp lệ?) then (Có)
+   :Lưu Loan;
+  else (Không)
+   :LoanError;
+  endif
+  :Redirect và thông báo;
+ endif
+else (Không)
+ :Từ chối hoặc chuyển đăng nhập;
+endif
+stop
+@enduml
