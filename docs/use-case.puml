@@ -1,0 +1,34 @@
+@startuml
+left to right direction
+actor "Khách" as Guest
+actor "Sinh viên" as Reader
+actor "Thủ thư" as Staff
+actor "Quản trị viên" as Admin
+rectangle "Thư viện Hẹn Mượn" {
+ usecase "Tra cứu sách" as Search
+ usecase "Xem chi tiết sách" as Detail
+ usecase "Giữ sách" as Reserve
+ usecase "Xem lượt cá nhân" as Own
+ usecase "Hủy lượt giữ" as Cancel
+ usecase "Tra cứu lượt tại quầy" as Desk
+ usecase "Giao sách" as Handover
+ usecase "Nhận trả" as Return
+ usecase "Quản lý đầu sách và bản" as Manage
+ usecase "Quản lý tài khoản" as Users
+ usecase "Kiểm tra bản khả dụng" as Stock
+}
+Guest -- Search
+Guest -- Detail
+Reader -- Search
+Reader -- Detail
+Reader -- Reserve
+Reader -- Own
+Reader -- Cancel
+Staff -- Desk
+Staff -- Handover
+Staff -- Return
+Staff -- Cancel
+Admin -- Manage
+Admin -- Users
+Reserve ..> Stock : <<include>>
+@enduml
