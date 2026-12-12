@@ -1,6 +1,6 @@
 # Kế hoạch và nhật ký dự án
 
-Lập vào 06/12/2026 theo giờ Việt Nam. Kế hoạch dưới đây là đường cơ sở 40 giờ ước lượng, gồm kiểm thử, hồ sơ và diễn tập. Tuần 1 bắt đầu tại mốc khởi tạo. Lịch thi và mốc nộp thủ công theo LMS.
+Lập vào 11/12/2026 theo giờ Việt Nam. Kế hoạch dưới đây là đường cơ sở 40 giờ ước lượng, gồm kiểm thử, hồ sơ và diễn tập. Tuần 1 bắt đầu tại mốc khởi tạo. Lịch thi và mốc nộp thủ công theo LMS.
 
 ## Bài tập ước lượng trong tài liệu học phần
 
